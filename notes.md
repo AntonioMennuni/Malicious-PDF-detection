@@ -49,3 +49,9 @@ Nested cross-validation and final cross-validation on the entire dataset to trai
 - Random forest
 - KNN
 - SVM
+
+### Why we use the F2-score
+
+We treat malicious PDFs as the positive class (1) and benign PDFs as the negative class (0). We prioritize minimizing **false negatives** because a malicious PDF classified as benign could pass through the detector undetected.
+
+We therefore use the **F2-score** as our primary metric for hyperparameter tuning and model selection. It gives more weight to recall (so more weight to minimazing false negatives) than to precision while still penalizing false positives.
