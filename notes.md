@@ -40,3 +40,12 @@ These features may help a classifier recognize patterns in how PDFs were generat
 For example, `pos_image_min` indicates where the first image marker occurs in the file, regardless of where the image appears on the page.
 
 Valid positions range from 0 (the beginning of the file) to 1 (the end). A lot of those features present the value `-1` many times. We decided to interpret `-1` as a special value indicating that no marker position is available. For example, if no image markers are detected, their minimum, average and maximum positions are undefined. We keep `-1` because missing markers or unavailable positions may help distinguish malicious PDFs from benign ones.
+
+### Models to be used and evaluation procedure
+
+Nested cross-validation and final cross-validation on the entire dataset to train the best model with the best configuration of hyperparameters.
+
+- Decision tree
+- Random forest
+- KNN
+- SVM
